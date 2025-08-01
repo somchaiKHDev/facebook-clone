@@ -303,8 +303,8 @@ const ContentPost: NextPage = () => {
                 <p>
                   &apos;Road to Nowhere&apos; เป็นแทร็กจากอัลบั้ม No More Tears
                   (1991) และนี่เป็นอีกครั้งที่ซีรีส์นี้ใช้เพลงคลาสสิกร็อก/เมทัล
-                  เช่นเดียวกับซีซันแรกที่เคยใช้เพลง "Home Sweet Home" ของ Mötley
-                  Crüe ในฉากสำคัญของเรื่อง
+                  เช่นเดียวกับซีซันแรกที่เคยใช้เพลง &apos;Home Sweet Home&apos;
+                  ของ Mötley Crüe ในฉากสำคัญของเรื่อง
                 </p>
                 <p>
                   ตัวอย่างใหม่ของ Peacemaker ซีซัน 2 เผยให้เห็น Christopher
