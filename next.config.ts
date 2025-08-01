@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
       "scontent.fbkk5-3.fna.fbcdn.net",
       "scontent.fbkk5-1.fna.fbcdn.net",
       "cdn3.iconfinder.com",
+      "static.xx.fbcdn.net",
     ],
   },
 };

@@ -13,10 +13,12 @@ const ContentPost: NextPage = () => {
         <Card className="max-w">
           <div className="-m-2 flex flex-col gap-3">
             <div className="flex h-10 items-center gap-2">
-              <img
+              <Image
                 className="ml-auto h-10 w-10 cursor-pointer rounded-full object-cover object-right"
                 src="https://scontent.fbkk5-3.fna.fbcdn.net/v/t39.30808-6/525308852_30506651922283463_3030943568651911821_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=gziICuvzlgUQ7kNvwFp8OcZ&_nc_oc=AdmUwzULAckGkkNWKfzbxyfwoZZ59uYBG7hVU7NYpVFAlOC4PIdA-fG_arNNWXkQNGc&_nc_zt=23&_nc_ht=scontent.fbkk5-3.fna&_nc_gid=UihR4Ao-NLaBZyl55q_B-w&oh=00_AfTOHV7PmG0NRz_XJgW4UZX0PV8CpajFbzRdil6v9FMmqA&oe=689289D2"
                 alt="user photo"
+                width={40}
+                height={40}
               />
               <div className="text-md flex h-full w-full cursor-pointer items-center rounded-3xl bg-gray-200 px-4 text-gray-500">
                 คุณคิดอะไรอยู่...
@@ -29,9 +31,11 @@ const ContentPost: NextPage = () => {
                   type="button"
                   className="group flex cursor-pointer items-center justify-center gap-2 p-2 hover:bg-gray-50 dark:hover:bg-gray-800"
                 >
-                  <img
+                  <Image
                     src="https://static.xx.fbcdn.net/rsrc.php/v4/yr/r/c0dWho49-X3.png"
-                    alt=""
+                    alt="c0dWho49"
+                    width={36}
+                    height={36}
                   />
                   <span className="text-sm text-gray-500 group-hover:text-blue-600 dark:text-gray-400 dark:group-hover:text-blue-500">
                     วีดีโอถ่ายทอดสด
@@ -41,9 +45,11 @@ const ContentPost: NextPage = () => {
                   type="button"
                   className="group flex cursor-pointer items-center justify-center gap-2 p-2 hover:bg-gray-50 dark:hover:bg-gray-800"
                 >
-                  <img
+                  <Image
                     src="https://static.xx.fbcdn.net/rsrc.php/v4/y7/r/Ivw7nhRtXyo.png"
-                    alt=""
+                    alt="Ivw7nhRtXyo"
+                    width={36}
+                    height={36}
                   />
                   <span className="text-sm text-gray-500 group-hover:text-blue-600 dark:text-gray-400 dark:group-hover:text-blue-500">
                     รูภาพ / วีดีโอ
@@ -53,9 +59,11 @@ const ContentPost: NextPage = () => {
                   type="button"
                   className="group flex cursor-pointer items-center justify-center gap-2 p-2 hover:bg-gray-50 dark:hover:bg-gray-800"
                 >
-                  <img
+                  <Image
                     src="https://static.xx.fbcdn.net/rsrc.php/v4/y-/r/t2NS5_5UwDb.png"
-                    alt=""
+                    alt="t2NS5_5UwDb"
+                    width={36}
+                    height={36}
                   />
                   <span className="text-sm text-gray-500 group-hover:text-blue-600 dark:text-gray-400 dark:group-hover:text-blue-500">
                     คลิป
@@ -72,10 +80,12 @@ const ContentPost: NextPage = () => {
             <>
               <div className="flex justify-between p-4">
                 <div className="flex gap-3">
-                  <img
+                  <Image
                     className="h-10 w-10 cursor-pointer rounded-full object-cover object-right"
                     src="https://scontent.fbkk5-3.fna.fbcdn.net/v/t39.30808-6/525308852_30506651922283463_3030943568651911821_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=gziICuvzlgUQ7kNvwFp8OcZ&_nc_oc=AdmUwzULAckGkkNWKfzbxyfwoZZ59uYBG7hVU7NYpVFAlOC4PIdA-fG_arNNWXkQNGc&_nc_zt=23&_nc_ht=scontent.fbkk5-3.fna&_nc_gid=UihR4Ao-NLaBZyl55q_B-w&oh=00_AfTOHV7PmG0NRz_XJgW4UZX0PV8CpajFbzRdil6v9FMmqA&oe=689289D2"
                     alt="user photo"
+                    width={40}
+                    height={40}
                   />
                   <div className="flex flex-col">
                     <div className="font-medium">Somchai Khongsap</div>
@@ -141,10 +151,12 @@ const ContentPost: NextPage = () => {
           <div className="-m-4">
             <div className="mb-2 flex justify-between">
               <div className="flex items-center gap-2">
-                <img
+                <Image
                   src="data:image/svg+xml,%3Csvg fill='none' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M16.0001 7.9996c0 4.418-3.5815 7.9996-7.9995 7.9996S.001 12.4176.001 7.9996 3.5825 0 8.0006 0C12.4186 0 16 3.5815 16 7.9996Z' fill='url(%23paint0_linear_15251_63610)'/%3E%3Cpath d='M16.0001 7.9996c0 4.418-3.5815 7.9996-7.9995 7.9996S.001 12.4176.001 7.9996 3.5825 0 8.0006 0C12.4186 0 16 3.5815 16 7.9996Z' fill='url(%23paint1_radial_15251_63610)'/%3E%3Cpath d='M16.0001 7.9996c0 4.418-3.5815 7.9996-7.9995 7.9996S.001 12.4176.001 7.9996 3.5825 0 8.0006 0C12.4186 0 16 3.5815 16 7.9996Z' fill='url(%23paint2_radial_15251_63610)' fill-opacity='.5'/%3E%3Cpath d='M7.3014 3.8662a.6974.6974 0 0 1 .6974-.6977c.6742 0 1.2207.5465 1.2207 1.2206v1.7464a.101.101 0 0 0 .101.101h1.7953c.992 0 1.7232.9273 1.4917 1.892l-.4572 1.9047a2.301 2.301 0 0 1-2.2374 1.764H6.9185a.5752.5752 0 0 1-.5752-.5752V7.7384c0-.4168.097-.8278.2834-1.2005l.2856-.5712a3.6878 3.6878 0 0 0 .3893-1.6509l-.0002-.4496ZM4.367 7a.767.767 0 0 0-.7669.767v3.2598a.767.767 0 0 0 .767.767h.767a.3835.3835 0 0 0 .3835-.3835V7.3835A.3835.3835 0 0 0 5.134 7h-.767Z' fill='%23fff'/%3E%3Cdefs%3E%3CradialGradient id='paint1_radial_15251_63610' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='rotate(90 .0005 8) scale(7.99958)'%3E%3Cstop offset='.5618' stop-color='%230866FF' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%230866FF' stop-opacity='.1'/%3E%3C/radialGradient%3E%3CradialGradient id='paint2_radial_15251_63610' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='rotate(45 -4.5257 10.9237) scale(10.1818)'%3E%3Cstop offset='.3143' stop-color='%2302ADFC'/%3E%3Cstop offset='1' stop-color='%2302ADFC' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='paint0_linear_15251_63610' x1='2.3989' y1='2.3999' x2='13.5983' y2='13.5993' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%2302ADFC'/%3E%3Cstop offset='.5' stop-color='%230866FF'/%3E%3Cstop offset='1' stop-color='%232B7EFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E"
-                  alt=""
+                  alt="ssss"
                   className="h-5 w-5"
+                  width={20}
+                  height={20}
                 />
                 <div className="cursor-pointer text-sm font-normal hover:underline">
                   12
@@ -223,10 +235,12 @@ const ContentPost: NextPage = () => {
             <>
               <div className="flex justify-between p-4">
                 <div className="flex gap-3">
-                  <img
+                  <Image
                     className="h-10 w-10 cursor-pointer rounded-full object-cover object-right"
                     src="https://scontent.fbkk5-3.fna.fbcdn.net/v/t39.30808-6/525308852_30506651922283463_3030943568651911821_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=gziICuvzlgUQ7kNvwFp8OcZ&_nc_oc=AdmUwzULAckGkkNWKfzbxyfwoZZ59uYBG7hVU7NYpVFAlOC4PIdA-fG_arNNWXkQNGc&_nc_zt=23&_nc_ht=scontent.fbkk5-3.fna&_nc_gid=UihR4Ao-NLaBZyl55q_B-w&oh=00_AfTOHV7PmG0NRz_XJgW4UZX0PV8CpajFbzRdil6v9FMmqA&oe=689289D2"
                     alt="user photo"
+                    width={40}
+                    height={40}
                   />
                   <div className="flex flex-col">
                     <div className="font-medium">Somchai Khongsap</div>
@@ -282,12 +296,13 @@ const ContentPost: NextPage = () => {
               <div className="px-4 pb-2 text-sm">
                 <p>
                   ซีรีส์ Peacemaker ซีซัน 2 ที่นำแสดงโดย John Cena
-                  ได้ปล่อยตัวอย่างใหม่ออกมาแล้ว โดยใช้เพลง "Road to Nowhere"
-                  ของเจ้าชายแห่งรัตติกาลผู้ล่วงลับ Ozzy Osbourne เป็นเพลงประกอบ
+                  ได้ปล่อยตัวอย่างใหม่ออกมาแล้ว โดยใช้เพลง &apos;Road to
+                  Nowhere&apos; ของเจ้าชายแห่งรัตติกาลผู้ล่วงลับ Ozzy Osbourne
+                  เป็นเพลงประกอบ
                 </p>
                 <p>
-                  "Road to Nowhere" เป็นแทร็กจากอัลบั้ม No More Tears (1991)
-                  และนี่เป็นอีกครั้งที่ซีรีส์นี้ใช้เพลงคลาสสิกร็อก/เมทัล
+                  &apos;Road to Nowhere&apos; เป็นแทร็กจากอัลบั้ม No More Tears
+                  (1991) และนี่เป็นอีกครั้งที่ซีรีส์นี้ใช้เพลงคลาสสิกร็อก/เมทัล
                   เช่นเดียวกับซีซันแรกที่เคยใช้เพลง "Home Sweet Home" ของ Mötley
                   Crüe ในฉากสำคัญของเรื่อง
                 </p>
@@ -313,10 +328,12 @@ const ContentPost: NextPage = () => {
           <div className="-m-4">
             <div className="mb-2 flex justify-between">
               <div className="flex items-center gap-2">
-                <img
+                <Image
                   src="data:image/svg+xml,%3Csvg fill='none' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M16.0001 7.9996c0 4.418-3.5815 7.9996-7.9995 7.9996S.001 12.4176.001 7.9996 3.5825 0 8.0006 0C12.4186 0 16 3.5815 16 7.9996Z' fill='url(%23paint0_linear_15251_63610)'/%3E%3Cpath d='M16.0001 7.9996c0 4.418-3.5815 7.9996-7.9995 7.9996S.001 12.4176.001 7.9996 3.5825 0 8.0006 0C12.4186 0 16 3.5815 16 7.9996Z' fill='url(%23paint1_radial_15251_63610)'/%3E%3Cpath d='M16.0001 7.9996c0 4.418-3.5815 7.9996-7.9995 7.9996S.001 12.4176.001 7.9996 3.5825 0 8.0006 0C12.4186 0 16 3.5815 16 7.9996Z' fill='url(%23paint2_radial_15251_63610)' fill-opacity='.5'/%3E%3Cpath d='M7.3014 3.8662a.6974.6974 0 0 1 .6974-.6977c.6742 0 1.2207.5465 1.2207 1.2206v1.7464a.101.101 0 0 0 .101.101h1.7953c.992 0 1.7232.9273 1.4917 1.892l-.4572 1.9047a2.301 2.301 0 0 1-2.2374 1.764H6.9185a.5752.5752 0 0 1-.5752-.5752V7.7384c0-.4168.097-.8278.2834-1.2005l.2856-.5712a3.6878 3.6878 0 0 0 .3893-1.6509l-.0002-.4496ZM4.367 7a.767.767 0 0 0-.7669.767v3.2598a.767.767 0 0 0 .767.767h.767a.3835.3835 0 0 0 .3835-.3835V7.3835A.3835.3835 0 0 0 5.134 7h-.767Z' fill='%23fff'/%3E%3Cdefs%3E%3CradialGradient id='paint1_radial_15251_63610' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='rotate(90 .0005 8) scale(7.99958)'%3E%3Cstop offset='.5618' stop-color='%230866FF' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%230866FF' stop-opacity='.1'/%3E%3C/radialGradient%3E%3CradialGradient id='paint2_radial_15251_63610' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='rotate(45 -4.5257 10.9237) scale(10.1818)'%3E%3Cstop offset='.3143' stop-color='%2302ADFC'/%3E%3Cstop offset='1' stop-color='%2302ADFC' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='paint0_linear_15251_63610' x1='2.3989' y1='2.3999' x2='13.5983' y2='13.5993' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%2302ADFC'/%3E%3Cstop offset='.5' stop-color='%230866FF'/%3E%3Cstop offset='1' stop-color='%232B7EFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E"
-                  alt=""
+                  alt="dsds"
                   className="h-5 w-5"
+                  width={20}
+                  height={20}
                 />
                 <div className="cursor-pointer text-sm font-normal hover:underline">
                   580
