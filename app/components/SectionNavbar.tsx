@@ -1,5 +1,6 @@
 import { NextPage } from "next";
 import BottomNavigation from "./BottomNavigation";
+import Image from "next/image";
 
 const SectionNavbar: NextPage = () => {
   return (
@@ -108,10 +109,12 @@ const SectionNavbar: NextPage = () => {
                 data-dropdown-placement="bottom"
               >
                 <span className="sr-only">Open user menu</span>
-                <img
+                <Image
                   className="ml-auto h-10 w-10 cursor-pointer rounded-full object-cover object-right"
                   src="https://scontent.fbkk5-3.fna.fbcdn.net/v/t39.30808-6/525308852_30506651922283463_3030943568651911821_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=gziICuvzlgUQ7kNvwFp8OcZ&_nc_oc=AdmUwzULAckGkkNWKfzbxyfwoZZ59uYBG7hVU7NYpVFAlOC4PIdA-fG_arNNWXkQNGc&_nc_zt=23&_nc_ht=scontent.fbkk5-3.fna&_nc_gid=UihR4Ao-NLaBZyl55q_B-w&oh=00_AfTOHV7PmG0NRz_XJgW4UZX0PV8CpajFbzRdil6v9FMmqA&oe=689289D2"
-                  alt="user photo"
+                  alt="User profile image"
+                  width={40}
+                  height={40}
                 />
               </button>
             </div>

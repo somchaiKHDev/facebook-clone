@@ -1,4 +1,5 @@
 import { NextPage } from "next";
+import Image from "next/image";
 
 const users = [
   "สมชาย คงทรัพย์",
@@ -27,10 +28,12 @@ const ContentRight: NextPage = () => {
             </div>
             <div className="rounded-xl px-3 py-1.5 hover:bg-gray-100">
               <div className="items-cente flex h-40 gap-2">
-                <img
+                <Image
                   className="h-40 w-40 cursor-pointer rounded-md object-cover object-right"
                   src="https://scontent.fbkk5-1.fna.fbcdn.net/v/t45.1600-4/527101879_2197508791137376_6966101243803899048_n.jpg?stp=cp0_dst-jpg_q75_s526x296_spS444_tt6&_nc_cat=109&ccb=1-7&_nc_sid=c02adf&_nc_ohc=7zHgcEXgTl8Q7kNvwFwRtOp&_nc_oc=AdmH2CceXmRSzsujLPPo8VirnwJULnvxRwLPNLMSUSVoFa8E0o5ZHzqiofbNfouSadk&_nc_zt=1&_nc_ht=scontent.fbkk5-1.fna&_nc_gid=hMBXB3rfQYoOpzMGeNZ4ow&oh=00_AfTKxhTj43VX6_qo3a_i5pfc0mBs8XLCsqnuTqfhnwYlIQ&oe=6892DEF6"
                   alt="user photo"
+                  width={40}
+                  height={40}
                 />
                 <div>
                   <div className="flex h-full w-full cursor-pointer items-center">
@@ -119,10 +122,12 @@ const ContentRight: NextPage = () => {
                 key={name}
               >
                 <div className="items-cente flex h-10 gap-2">
-                  <img
+                  <Image
                     className="ml-auto h-10 w-10 cursor-pointer rounded-full object-cover object-right"
                     src="https://cdn3.iconfinder.com/data/icons/web-design-and-development-2-6/512/87-1024.png"
                     alt="user photo"
+                    width={40}
+                    height={40}
                   />
                   <div className="text-md flex h-full w-full cursor-pointer items-center font-medium">
                     {name}
